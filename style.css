@@ -1,0 +1,149 @@
+/* ===== Global ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #f5f6f7;
+}
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px 28px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 20px;
+  color: #1f4e79;
+  border-bottom: 2px solid #1f4e79;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-size: 16px;
+  color: #222222;
+  margin-bottom: 2px;
+}
+
+p {
+  margin-bottom: 8px;
+}
+
+.detail {
+  color: #555555;
+  font-size: 15px;
+}
+
+.entry {
+  margin-bottom: 14px;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+/* ===== Header / Home ===== */
+header {
+  background-color: #1f4e79;
+  color: #ffffff;
+  text-align: center;
+  padding: 36px 20px 24px;
+}
+
+header h1 {
+  font-size: 30px;
+  letter-spacing: 0.5px;
+}
+
+.tagline {
+  font-size: 16px;
+  margin: 6px 0 16px;
+  color: #dbe7f3;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  margin: 0 10px;
+  padding: 4px 2px;
+  display: inline-block;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Lists ===== */
+.skills-list {
+  list-style: none;
+}
+
+.skills-list li {
+  background-color: #eef3f8;
+  border-left: 4px solid #1f4e79;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 0 4px 4px 0;
+}
+
+/* ===== Contact / Download button ===== */
+.download-btn {
+  display: inline-block;
+  background-color: #1f4e79;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.download-btn:hover {
+  background-color: #16395a;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #222222;
+  color: #cccccc;
+  text-align: center;
+  padding: 16px;
+  font-size: 13px;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 24px;
+  }
+
+  nav a {
+    display: block;
+    margin: 4px 0;
+  }
+
+  section {
+    padding: 18px;
+  }
+}
